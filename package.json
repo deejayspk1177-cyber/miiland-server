@@ -1,0 +1,8 @@
+{
+  "name": "miiland-server",
+  "version": "1.0.0",
+  "description": "MiiLand multiplayer server",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
